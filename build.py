@@ -3,7 +3,7 @@
 Edit text in src/*.html (or the shared header/footer in src/_layout.html), then run:  python3 build.py
 Change SITE below once the real domain is live."""
 import pathlib, re
-SITE = "https://lotusvalleyschool.vercel.app"
+SITE = "https://lotusvalley.vercel.app"
 root = pathlib.Path(__file__).parent
 layout = (root / "src/_layout.html").read_text(encoding="utf-8")
 paths = []
