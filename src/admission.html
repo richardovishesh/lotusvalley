@@ -1,0 +1,66 @@
+---
+title: Online Admission — 3% Off | Lotus Valley School
+desc: Register online at Lotus Valley School and get 3% off on the admission fee. Admissions open for Class 1 to 8.
+path: /admission
+page: admission
+scripts: <script src="/assets/admission.js" defer></script>
+---
+<section class="page-hero">
+  <div class="eyebrow">Admissions Open</div>
+  <h1>Online Admission</h1>
+  <p>Every child registered through this website gets 3% off on the admission fee.</p>
+</section>
+
+<section class="band alt">
+  <div class="wrap adm">
+    <div>
+      <div class="big3">3%</div>
+      <h2>Discount for online registration</h2>
+      <ol class="steps">
+        <li>Fill the form — it takes one minute</li>
+        <li>Get your discount code instantly</li>
+        <li>Send the code on WhatsApp, or show it at the school office</li>
+      </ol>
+      <div class="docs">
+        <h3>Documents to bring at admission</h3>
+        <ul>
+          <li>Child's birth certificate</li>
+          <li>Aadhaar card of the child and parents</li>
+          <li>Previous class report card and Transfer Certificate (for Class 2 and above)</li>
+          <li>4 passport-size photographs</li>
+        </ul>
+      </div>
+      <p class="terms">For any question, call <a class="tel" style="color:inherit;font-size:17px" href="tel:+919462249787">94622 49787</a></p>
+    </div>
+
+    <div>
+      <form class="form" id="form" novalidate>
+        <div class="f"><label for="child">Child's name</label><input id="child" name="child" autocomplete="off" required maxlength="60"></div>
+        <div class="two">
+          <div class="f"><label for="cls">Admission for</label>
+            <select id="cls" name="cls" required><option value="">Select class</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option></select></div>
+          <div class="f"><label for="village">Village / Town</label><input id="village" name="village" required maxlength="60"></div>
+        </div>
+        <div class="f"><label for="parent">Parent's name</label><input id="parent" name="parent" autocomplete="name" required maxlength="60"></div>
+        <div class="f"><label for="phone">Mobile number</label><input id="phone" name="phone" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="10-digit number" required></div>
+        <div class="f"><label for="prev">Previous school <span style="font-weight:400;color:var(--mute)">(if any)</span></label><input id="prev" name="prev" maxlength="80"></div>
+        <input class="hp" name="website" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="err" id="err" role="alert"></div>
+        <button class="btn gold" type="submit" id="submit">Register &amp; get 3% discount code</button>
+        <p class="terms">Discount applies to the admission fee only, for registrations made on this website. One code per child. The school management's decision is final.</p>
+      </form>
+
+      <div class="done" id="done" hidden>
+        <h2 style="font-size:28px">Thank you! Registration received</h2>
+        <p id="doneTxt"></p>
+        <div class="code" id="code"></div>
+        <p class="saved" id="saved"></p>
+        <div class="row">
+          <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+          <button class="btn line" id="copy" type="button">Copy code</button>
+        </div>
+        <p class="terms"><button class="btn line" id="again" type="button" style="min-height:40px;padding:4px 16px;font-size:15px">Register another child</button></p>
+      </div>
+    </div>
+  </div>
+</section>
